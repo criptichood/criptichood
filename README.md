@@ -21,7 +21,7 @@
 |---|---|
 | 📐 **AI takeoff estimator** | Reads construction blueprints and PDFs and pulls quantities still done by hand. |
 | 🧩 **[Idea Board](https://ideas.criptichood.com)** | A wall for a procedure. Pin each step, leave a note, point an agent at the board. |
-| ⚙️ **CRMs and automation** | Custom workflows across Airtable, WhatsApp, and APIs. |
+| ⚙️ **CRMs and automation** | Custom workflows across APIs, Databases and infrastructure. |
 | 🚀 **[Growency AI](https://growency.ai)** | Core developer. AI tools and automations for service businesses. |
 
 ### Stack
@@ -30,7 +30,7 @@
   <img src="https://skillicons.dev/icons?i=ts,nextjs,nodejs,postgres,python,tailwind,vercel,git" alt="Stack" />
 </p>
 
-Gemini and other model APIs, wired so a product is never stuck on one provider.
+Gemini, Anthropic, Vercel, and other model APIs, wired so a product is never stuck on one provider.
 
 ### Experience
 
